@@ -10,6 +10,7 @@ describe('Home', () => {
     await TestBed.configureTestingModule({
       imports: [Home]
     })
+
     .compileComponents();
 
     fixture = TestBed.createComponent(Home);
